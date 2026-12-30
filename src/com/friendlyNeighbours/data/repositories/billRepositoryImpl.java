@@ -6,7 +6,7 @@ import java.util.List;
 
 public class billRepositoryImpl implements billRepository {
 
-    private final List<bill> bills = new ArrayList<>();
+    private List<bill> bills = new ArrayList<>();
 
     @Override
     public void save(bill bill) {

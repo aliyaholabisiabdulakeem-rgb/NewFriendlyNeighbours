@@ -16,4 +16,5 @@ public interface UserRepository {
     public void deleteById(String userId);
 
     long count();
+    boolean existsByEmail(String email);
 }

@@ -9,6 +9,8 @@ public interface paymentRepository {
 
     List<payment> findAll();
 
+    List<payment> findByStatus(String status);
+
     void delete(payment payment);
 
     long count();
